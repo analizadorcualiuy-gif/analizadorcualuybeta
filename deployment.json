@@ -1,14 +1,14 @@
 ﻿{
-    "version":  "1.5.0-dev.28",
+    "version":  "2.0.0-dev.6",
     "limits":  {
                    "categories":  4,
                    "documents":  2,
                    "words":  10000
                },
-    "appSha256":  "4D08CF49BA7D0A9FAF2B673B98E10CE2B9B9F89F5C459EA630F53F395D515299",
-    "id":  "1229257c03ed4ae393c926797daf403d",
+    "appSha256":  "F44E9D455DC08C2F7E5AD492CD2923D0F5ADD3F7F0F3F729F1C37CF4A79256A9",
+    "id":  "7fc2ce63159a448487b144b10ed1d055",
     "interface":  "workspace-reader-2",
     "edition":  "Beta",
-    "date":  "2026-11-18T01:21:46.7295870Z",
-    "previousCommit":  "62769d86c6fab399760389ed4d01d26940215d32"
+    "date":  "2026-12-11T22:31:20.1840200Z",
+    "previousCommit":  "12356123cc6e6089201d02e38887754e74073e90"
 }
